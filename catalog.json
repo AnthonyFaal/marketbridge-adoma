@@ -1,0 +1,22 @@
+{
+  "supplierId": "adoma-farm-supplies-demo",
+  "supplierName": "Adoma Farm Supplies",
+  "demoData": true,
+  "currency": "GHS",
+  "updatedAt": "2026-12-27T00:00:00.000Z",
+  "products": [
+    {"id":"AD-RICE-J25","name":"Jasmine rice","category":"Grains","unit":"25 kg bag","unitPrice":420,"stockUnits":24,"minimumOrder":1,"notes":"Polished long-grain jasmine rice."},
+    {"id":"AD-RICE-B25","name":"Local brown rice","category":"Grains","unit":"25 kg bag","unitPrice":310,"stockUnits":18,"minimumOrder":1,"notes":"Locally sourced brown rice."},
+    {"id":"AD-OIL-V5","name":"Vegetable oil","category":"Cooking essentials","unit":"5 litre bottle","unitPrice":115,"stockUnits":42,"minimumOrder":1,"notes":"Sealed 5 litre bottle."},
+    {"id":"AD-BEAN-25","name":"Dried beans","category":"Grains and legumes","unit":"25 kg bag","unitPrice":360,"stockUnits":12,"minimumOrder":1,"notes":"Cleaned dry beans."},
+    {"id":"AD-EGG-30","name":"Farm eggs","category":"Fresh produce","unit":"crate of 30","unitPrice":65,"stockUnits":50,"minimumOrder":1,"notes":"Fresh eggs, one crate per unit."}
+  ],
+  "terms": {
+    "deliveryAreas": ["Accra","Tema","Madina","Legon"],
+    "deliveryFee": "Not specified in this demo catalogue; confirm directly with the supplier.",
+    "paymentMethods": ["Mobile Money","Cash on collection"],
+    "leadTime": "Not specified in this demo catalogue.",
+    "returns": "Not specified in this demo catalogue.",
+    "minimumOrderNote": "Minimum quantities are listed per item. Availability can change; confirm before purchase."
+  }
+}

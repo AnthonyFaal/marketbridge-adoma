@@ -1,0 +1,9 @@
+{
+  "networks": [
+    { "name": "adoma_catalog" }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}
